@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">NutriInfo</string>
+    <string name="SearchFood">BreakFast</string>
+    <string name="nutriinfo_eat_healthy_stay_healthy">NutriInfo - Eat Healthy Stay Healthy</string>
+    <string name="lunch">Lunch</string>
+    <string name="dinner">Dinner</string>
+    <string name="recipe_image">Recipe Image</string>
+    <string name="search_recipe">Search Recipe</string>
+    <string name="search">Search</string>
+    <string name="search_food">Search Food</string>
+    <string name="select_meal_type">Select Meal Type</string>
+    <string name="daily_calorie_intake_calculator">Daily Calorie Intake Calculator</string>
+    <string name="calculate_your_calories">Calculate Your Calories</string>
+    <string name="activity_calories_cal">Calories Calculator</string>
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+    <string-array name="activity_level_array">
+        <item>Sedentary (little or no exercise)</item>
+        <item>Lightly active (light exercise/sports 1-3 days/week)</item>
+        <item>Moderately active (moderate exercise/sports 3-5 days/week)</item>
+        <item>Very active (hard exercise/sports 6-7 days a week)</item>
+    </string-array>
+</resources>
